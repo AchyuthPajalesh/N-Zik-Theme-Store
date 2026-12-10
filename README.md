@@ -67,6 +67,8 @@ On GitHub, choose your own account and select only your **N-Zik-Theme-Store** fo
 
 [N-Zik roadmap](https://github.com/orgs/N-Zik-Group/projects/1)
 
+The two workflows above are Theme Store entry points for the shared roadmap automation maintained in [N-Zik Workspace](https://github.com/N-Zik-Group/N-Zik-Workspace#shared-roadmap-automation).
+
 ## 🛠️ Catalog checks
 
 [![Validate catalog](https://github.com/N-Zik-Group/N-Zik-Theme-Store/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik-Theme-Store/actions/workflows/validate-catalog.yml)
