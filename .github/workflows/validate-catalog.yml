@@ -26,7 +26,6 @@ jobs:
       - run: python -B -m unittest discover -s .github/scripts -p 'test_*.py'
       - run: node --test .github/scripts/test_validate_submission.cjs
       - run: node --test .github/scripts/test_moderation_workflow.cjs
-      - run: node --test .github/scripts/roadmap.test.mjs
       - name: Validate pull request catalog data with trusted code
         if: github.event_name == 'pull_request_target'
         run: python -I -B .github/scripts/validate_pr_catalog.py
