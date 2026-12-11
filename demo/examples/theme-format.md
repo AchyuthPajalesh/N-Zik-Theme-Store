@@ -56,6 +56,8 @@ Applying a theme preserves the saved value of each omitted field. Previews use t
 
 V3 exports omit the retired `actionButtonsSpacedEvenly` field. Existing V3 documents may still contain it as a boolean. V1 and V2 retain their original field requirement.
 
+Omit the retired player statistics bar fields `statsfornerds` and `statsExpanded` in new V3 catalog revisions. Existing V3 documents can still supply both fields as booleans. Current players display statistics through the in-player Information menu.
+
 When converting a V1 or V2 appearance, put the old `actionBarOrder` in `bottomActionOrder`, then remove `showTopActionsBar` and `navigation.toolbars.custom.playerTop`. Convert their layout to the three slots and use all `none` when the old top bar was disabled. Preserve the old Audio/Video fallback in the bottom bar unless the theme explicitly hid it. An enabled bottom Menu remains in the bottom bar. Keep the original revision and its index entry.
 
 ## 🎧 Built-in N-Zik presets

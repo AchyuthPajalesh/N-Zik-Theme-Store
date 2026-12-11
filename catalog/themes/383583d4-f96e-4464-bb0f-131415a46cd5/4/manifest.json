@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 3,
+  "themeId": "383583d4-f96e-4464-bb0f-131415a46cd5",
+  "revision": 4,
+  "title": "Pure Black, Animated Gradient & Glass Theme",
+  "description": "I've crafted a amazing theme featuring pure black, animated gradient and glass elements. I hope you like it :)",
+  "author": {
+    "githubId": 253926674,
+    "login": "LeonDayi"
+  },
+  "tags": [
+    "dark",
+    "animated-gradient",
+    "glass"
+  ],
+  "compatibility": {
+    "minVersionCode": 101
+  },
+  "appearance": {
+    "path": "appearance.json",
+    "sha256": "88a7a17e7c3823bfb1458dc29a39d6387665cb74c2535e03c9a07bd1838cbc6a"
+  },
+  "previews": [
+    {
+      "path": "previews/player-normal.webp",
+      "role": "player",
+      "sha256": "5ee9dca66eb67d63cd9fca86bc5ff5a64176020e5671d224fa177052638978e5"
+    },
+    {
+      "path": "previews/player-glass.webp",
+      "role": "player",
+      "sha256": "e4c7ca05c885f7aeefc87b53678af072e7e3d92c1fa5d4b7b55aeb8eb5d44877"
+    },
+    {
+      "path": "previews/queue-normal.webp",
+      "role": "queue",
+      "sha256": "909468d216056bf608cdfa82ff1585b23de2db349e4bd5cf05a6cad8babee99a"
+    },
+    {
+      "path": "previews/queue-glass.webp",
+      "role": "queue",
+      "sha256": "458901cf04fb1577085b1f419f90468f8f4d1532332367fe46995e4d9e24c8fe"
+    },
+    {
+      "path": "previews/lyrics-normal.webp",
+      "role": "other",
+      "sha256": "b2bb3e717047ab49536ad30478cd29f80c92a5086288601bd996b26d76d4b0d0"
+    },
+    {
+      "path": "previews/lyrics-glass.webp",
+      "role": "other",
+      "sha256": "c94986b446eaba293f48cd7ecfc6b5b41c39a6fe85a192b711802b2b074fcb2d"
+    },
+    {
+      "path": "previews/home-normal.webp",
+      "role": "other",
+      "sha256": "25b80f211ecf5da00ee710b3d4e83944b1a0282343b708173fc7542852296191"
+    },
+    {
+      "path": "previews/home-glass.webp",
+      "role": "other",
+      "sha256": "b4842e7f79486297688a17efcba95cf2ed62eedb5795b62d7fd53dc1836524d7"
+    },
+    {
+      "path": "previews/navigation-normal.webp",
+      "role": "navigation",
+      "sha256": "6d5909d467fec77815b2bee25858725b2feeb3c273d8b94c481ea59063e273b3"
+    },
+    {
+      "path": "previews/navigation-glass.webp",
+      "role": "navigation",
+      "sha256": "11ac49e419ad754cdb4f6dc231a3cfc0ea056f605c0f0d98698e08d1532b8079"
+    },
+    {
+      "path": "previews/album-normal.webp",
+      "role": "other",
+      "sha256": "988887d09bb9c7dac4c24e5c45a0125604e5e06b14b963807ffcb8c4619ae286"
+    },
+    {
+      "path": "previews/album-glass.webp",
+      "role": "other",
+      "sha256": "a11a044c8c77d941be511b0f3059992aaa72acbd2d34ef5c137e859e9afdd264"
+    },
+    {
+      "path": "previews/artist-normal.webp",
+      "role": "other",
+      "sha256": "29c89efb087c25f1aa1144829ae8aa904a498b25111e9788f2a8f71b8d3581ef"
+    },
+    {
+      "path": "previews/artist-glass.webp",
+      "role": "other",
+      "sha256": "3659bc1a1b3b1d531c60ad7e60dd5f9fd6d543a7436159c3c3264341c0a7e9c5"
+    },
+    {
+      "path": "previews/playlist-normal.webp",
+      "role": "other",
+      "sha256": "f1442439680917c96879e7430087a68ed9734f6cb2d9a98b82c849bb5574e941"
+    },
+    {
+      "path": "previews/playlist-glass.webp",
+      "role": "other",
+      "sha256": "2d8cb2500614d2c19dc8fbb4a405991b07b6aaf9fbf1735b7827c8c800bbf565"
+    },
+    {
+      "path": "previews/local-playlist-normal.webp",
+      "role": "other",
+      "sha256": "126531875698e38b7b7a3033d0984f4dd38b38e8b1934d4ada98e3963dd4adc9"
+    },
+    {
+      "path": "previews/local-playlist-glass.webp",
+      "role": "other",
+      "sha256": "cb5cee2fa733aae48439500a292ed1e894efeded3254d5c0367a15bd0f2f9d73"
+    },
+    {
+      "path": "previews/search-normal.webp",
+      "role": "other",
+      "sha256": "88c7781a705bc2900a14fd39408ad32e57bde23d1e44139f4f6609e193330a0f"
+    },
+    {
+      "path": "previews/search-glass.webp",
+      "role": "other",
+      "sha256": "42cc32e9e8386f45b0ce8ea573494b31391cd744bc55448d74bb97a3836b1310"
+    },
+    {
+      "path": "previews/search-albums-normal.webp",
+      "role": "other",
+      "sha256": "7b96a12c32a536dd9be2e30802b177a6621347ba930117d9baa993ea3ef45bb9"
+    },
+    {
+      "path": "previews/search-albums-glass.webp",
+      "role": "other",
+      "sha256": "795f72fff42d4ccd84c7a7ec25b437d72fe0d03d7ba91bc5e833e9710c17652f"
+    },
+    {
+      "path": "previews/search-artists-normal.webp",
+      "role": "other",
+      "sha256": "ced15e13ad571ce3cd6074dec9466ffc86f52b06654815c3c1eb69410bbd6405"
+    },
+    {
+      "path": "previews/search-artists-glass.webp",
+      "role": "other",
+      "sha256": "6dc6f0dc589b19df247c1a6069cba703fddc22364445db4f9b1dd2f07a749fec"
+    },
+    {
+      "path": "previews/player-playing-normal.webp",
+      "role": "other",
+      "sha256": "e856dc65e339fc66518afba5c011e1db23f040c859bb688332bd3b908e615365"
+    },
+    {
+      "path": "previews/player-playing-glass.webp",
+      "role": "other",
+      "sha256": "f237cabb74f4b8de4faaaeb4ff70a259c1b387cb2e9ad2d3e07d1ef1411993a6"
+    },
+    {
+      "path": "previews/miniplayer-playing-normal.webp",
+      "role": "other",
+      "sha256": "451bf7fd7903fcdf92996c2a05f57bd952f0d49cde2a77661a556868c8ff36d2"
+    },
+    {
+      "path": "previews/miniplayer-playing-glass.webp",
+      "role": "other",
+      "sha256": "507c960310d66881373d744d7f8a8295d21911143e2b62bb491925247bb92bb5"
+    },
+    {
+      "path": "previews/menu-normal.webp",
+      "role": "other",
+      "sha256": "75b3a50c87256c75c036d52d00411cc91f1507ccde247fde10c8bcb629941cc7"
+    },
+    {
+      "path": "previews/menu-glass.webp",
+      "role": "other",
+      "sha256": "4e8e2f9ecfbd2f721b573b46456994a4d29ebc6dd2af151abcdf1d551ec38888"
+    },
+    {
+      "path": "previews/dialog-normal.webp",
+      "role": "other",
+      "sha256": "38d2ca7a1c19ae735471cac398f9f87085876650a3cd161a01f5cbc0e307a88e"
+    },
+    {
+      "path": "previews/dialog-glass.webp",
+      "role": "other",
+      "sha256": "914805a3f211c7c40fca21dc49c0bfb45eaf79c8f260302f2efeb83188e49da7"
+    }
+  ],
+  "publishedOn": "2026-11-18"
+}

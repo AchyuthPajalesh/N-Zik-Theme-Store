@@ -703,7 +703,8 @@
               "type": "boolean"
             },
             "statsfornerds": {
-              "type": "boolean"
+              "type": "boolean",
+              "deprecated": true
             },
             "queueDurationExpanded": {
               "type": "boolean"
@@ -721,7 +722,8 @@
               "type": "boolean"
             },
             "statsExpanded": {
-              "type": "boolean"
+              "type": "boolean",
+              "deprecated": true
             },
             "actionExpanded": {
               "type": "boolean"

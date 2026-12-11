@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 3,
+  "themeId": "835ee11b-421e-41a1-8de2-5c82ffbe4fca",
+  "revision": 4,
+  "title": "My player",
+  "description": "Cool and beautiful player I use every day",
+  "author": {
+    "githubId": 104271365,
+    "login": "OrangeZXZ"
+  },
+  "tags": [
+    "animated-gradient",
+    "audio-waves",
+    "dark"
+  ],
+  "compatibility": {
+    "minVersionCode": 101
+  },
+  "appearance": {
+    "path": "appearance.json",
+    "sha256": "eaad6fb4fd6a441c16bf4f30bbb37ceb73de0f25a368bd7953fa24d28afe63ca"
+  },
+  "previews": [
+    {
+      "path": "previews/player-normal.webp",
+      "role": "player",
+      "sha256": "0c062ae1242a4eb1d430db921140c6a5b71e13bd5006cc35f50dd65c89e01e81"
+    },
+    {
+      "path": "previews/player-glass.webp",
+      "role": "player",
+      "sha256": "4086ebc7633237e4fb58693fa1d68537979c3e5c9ffcc4743a958d6ba734808f"
+    },
+    {
+      "path": "previews/queue-normal.webp",
+      "role": "queue",
+      "sha256": "7477dd6fb7090ebf7112c667d5f24c51dc80b5e8c5a99ee3c3c2be9f3f721a04"
+    },
+    {
+      "path": "previews/queue-glass.webp",
+      "role": "queue",
+      "sha256": "4361996a7110640b031c255c8aeb8f6af06579521d121f78949f0383f28f5ed3"
+    },
+    {
+      "path": "previews/lyrics-normal.webp",
+      "role": "other",
+      "sha256": "014446c0ba40575cf670b9c42f4502bba2cb32c0920886aa2ec62664b7df6866"
+    },
+    {
+      "path": "previews/lyrics-glass.webp",
+      "role": "other",
+      "sha256": "6c9db1ebd09a2c0246f9e4358b24ea88a5fe7038ae2e21af6481c8a809b2a832"
+    },
+    {
+      "path": "previews/home-normal.webp",
+      "role": "other",
+      "sha256": "07b103d4de99a7cf718cdb92d0db573314bc6b48078c5f1580a7289bbe4ccfb5"
+    },
+    {
+      "path": "previews/home-glass.webp",
+      "role": "other",
+      "sha256": "4654f2e9badce34f9eaa863d53b97518cd03c8679fcbab81587df3513dfef218"
+    },
+    {
+      "path": "previews/navigation-normal.webp",
+      "role": "navigation",
+      "sha256": "8e799d42d2282099ee9e7abb4335eb43679d11d7b963eac03ed8e90ab123c02e"
+    },
+    {
+      "path": "previews/navigation-glass.webp",
+      "role": "navigation",
+      "sha256": "877d904bd7d151cd01e9fdae7001b3cd7ef98614c77f14a5e8ded59dd88af0b1"
+    },
+    {
+      "path": "previews/album-normal.webp",
+      "role": "other",
+      "sha256": "7cee6e4ccf6e2b484470c296ac010ed6f2574ec8b5c9af7c5507a4d50781a062"
+    },
+    {
+      "path": "previews/album-glass.webp",
+      "role": "other",
+      "sha256": "c24b314b0bd577921fba852b27f29d409b1d7a640ce34f8132a879152f404db0"
+    },
+    {
+      "path": "previews/artist-normal.webp",
+      "role": "other",
+      "sha256": "091f8fed983d4e0e2e3a0b8d1da8f857cfaee386672ec3ce23acfd8c0d3ce09e"
+    },
+    {
+      "path": "previews/artist-glass.webp",
+      "role": "other",
+      "sha256": "85bfb0ecb999b92a41efc5a3c30f62838c71d584c345312b8bbbec5fa0b99737"
+    },
+    {
+      "path": "previews/playlist-normal.webp",
+      "role": "other",
+      "sha256": "6d63849a212f087801da9b00257a6e849e2f1be782bdff5828fa9ae179caee65"
+    },
+    {
+      "path": "previews/playlist-glass.webp",
+      "role": "other",
+      "sha256": "60853c62fba4c69bf4a4d4c3c187696ab3266a251ac62d79f65c45b9164ff3f7"
+    },
+    {
+      "path": "previews/local-playlist-normal.webp",
+      "role": "other",
+      "sha256": "486a741c896dfe2f2e09e8c6ebe1c29c284164489a0f85dfcf095054c36f33c0"
+    },
+    {
+      "path": "previews/local-playlist-glass.webp",
+      "role": "other",
+      "sha256": "fafb006437893fc2c42f3dfa0dc9189ab05bcef10f0585a6a672ff165e27f8ef"
+    },
+    {
+      "path": "previews/search-normal.webp",
+      "role": "other",
+      "sha256": "caa0cedc37e42d92f81f49a61ed0d271afa1a1b9836cca48820de503c353aab2"
+    },
+    {
+      "path": "previews/search-glass.webp",
+      "role": "other",
+      "sha256": "4c60f22c50021291c878d7220ad6b6d329a443ce9a12e3e6330518156a46e4b4"
+    },
+    {
+      "path": "previews/search-albums-normal.webp",
+      "role": "other",
+      "sha256": "6c752950611a953541bf71c91801a4d29d859dac50fc63efa72d8df4aa57b011"
+    },
+    {
+      "path": "previews/search-albums-glass.webp",
+      "role": "other",
+      "sha256": "ffd74841c7b456f6c123f3f0d490e82779fbb99acaec67428e267924e88ec765"
+    },
+    {
+      "path": "previews/search-artists-normal.webp",
+      "role": "other",
+      "sha256": "cba87ebc893325f934b4c70d865c71e3a1c3d8fb39f321f224ad61256d97d2ab"
+    },
+    {
+      "path": "previews/search-artists-glass.webp",
+      "role": "other",
+      "sha256": "99ebf6001cc3db5055ab342efc3dc8bcb7716a5c51e100d06979f30a15298cc3"
+    },
+    {
+      "path": "previews/player-playing-normal.webp",
+      "role": "other",
+      "sha256": "fcded7bd6db7d42edc59304499c012ee0e6fd7a05dd1bf1bffd81031e2e99391"
+    },
+    {
+      "path": "previews/player-playing-glass.webp",
+      "role": "other",
+      "sha256": "b7767a33b849228e58cbb4434121555bc5cc78798ff6a9c1e1e6c736e19f8dce"
+    },
+    {
+      "path": "previews/miniplayer-playing-normal.webp",
+      "role": "other",
+      "sha256": "5f2b58008f4ff2f6b19f3ba513c17403b6591e9a8fe7ec59e787785e72494308"
+    },
+    {
+      "path": "previews/miniplayer-playing-glass.webp",
+      "role": "other",
+      "sha256": "e29e38ed0839ad14e2bad298664f797d3028106bfc5115c877d25f19c1d54db1"
+    },
+    {
+      "path": "previews/menu-normal.webp",
+      "role": "other",
+      "sha256": "0ee0f411c90c994b00c51500752e50e13ad5a7aa43dad3c6aeccba9b80cac1b2",
+      "caption": "Menu · Normal"
+    },
+    {
+      "path": "previews/menu-glass.webp",
+      "role": "other",
+      "sha256": "43f105c9fd4d875ef25a6f2d2e0c9ccd645fae9c3a85b1f79b711c916f042e1c",
+      "caption": "Menu · Glass"
+    },
+    {
+      "path": "previews/dialog-normal.webp",
+      "role": "other",
+      "sha256": "3054d088cf4f2550f856504cf991ebe5ed66cb54cd7922ba702f5c9a07c06eca",
+      "caption": "Dialog · Normal"
+    },
+    {
+      "path": "previews/dialog-glass.webp",
+      "role": "other",
+      "sha256": "7dc3c6cfb0a8c9d013dfb602c1e8a177707264e430bf48d75ee4d1122407d15b",
+      "caption": "Dialog · Glass"
+    }
+  ],
+  "publishedOn": "2026-11-15"
+}
