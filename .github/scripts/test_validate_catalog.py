@@ -212,6 +212,28 @@ class CatalogValidationTest(unittest.TestCase):
                 player["actionButtonsSpacedEvenly"] = value
                 self.assertEqual(isinstance(value, bool), validator.is_valid(appearance))
 
+    def test_v3_video_subtitle_style_is_optional_and_typed(self):
+        path = catalog.CATALOG / "themes" / MINIMAL_THEME_ID / "2" / "appearance.json"
+        appearance = catalog.load_json(path, catalog.THEME_DOCUMENT_LIMIT)
+        player = appearance["categories"]["playerAndQueue"]
+        validator = catalog.load_schema("appearance", 3)
+        player.pop("videoSubtitleSize", None)
+        player.pop("videoSubtitleBackground", None)
+        self.assertTrue(validator.is_valid(appearance))
+        for size in (12, 14, 16, 18, 20, 24, 28, 32):
+            for background in (True, False):
+                player.update(videoSubtitleSize=size, videoSubtitleBackground=background,
+                              autoHideVideoButtons=background, autoHideLyricsButtons=not background)
+                self.assertTrue(validator.is_valid(appearance))
+        for key, value in (("videoSubtitleSize", 25), ("videoSubtitleSize", "16"),
+                           ("autoHideVideoButtons", 1), ("autoHideLyricsButtons", "true"),
+                           ("videoSubtitleBackground", 1), ("videoSubtitleBackground", "false")):
+            with self.subTest(key=key, value=value):
+                player.update(videoSubtitleSize=16, videoSubtitleBackground=True,
+                              autoHideVideoButtons=False, autoHideLyricsButtons=False)
+                player[key] = value
+                self.assertFalse(validator.is_valid(appearance))
+
     def test_sparse_bottom_action_spacing_is_an_optional_v3_boolean(self):
         path = catalog.CATALOG / "themes" / MINIMAL_THEME_ID / "2" / "appearance.json"
         appearance = catalog.load_json(path, catalog.THEME_DOCUMENT_LIMIT)

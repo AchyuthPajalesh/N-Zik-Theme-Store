@@ -46,10 +46,13 @@ When converting a V1 appearance, remove the `video` property from `playerAndQueu
 
 The `playerAndQueue` category defines `topActionSlots` with exactly three IDs in screen order. Use `none` to leave a slot empty. The category's optional `bottomActionOrder` accepts the previous wire IDs and `audioVideo`. Its optional `actionButtons.audioVideo` switch defaults to off.
 
-V3 supports three optional `playerAndQueue` fields for the bottom action bar.
+V3 supports the following optional `playerAndQueue` fields for the action bar, subtitles and overlay buttons.
 
 - `actionBarWidth` accepts `medium`, `small`, `big`, `biggest`, or `expanded`.
 - `actionBarWidthFollowsTimeline` is a boolean. Set it to `true` to use the timeline width or `false` to use the action bar width preset.
+- `videoSubtitleSize` optionally sets the caption text size in sp. Accepted sizes are 12, 14, 16, 18, 20, 24, 28 and 32. The preview default is 16.
+- `autoHideVideoButtons` and `autoHideLyricsButtons` optionally hide the overlay buttons after inactivity. Both default to true.
+- `videoSubtitleBackground` optionally controls the dark caption background. The preview default is true. Omitted fields leave the user’s preferences unchanged. Language, subtitle activation and video quality remain personal settings.
 - `sparseBottomActionsSpacedEvenly` is a boolean. Set it to `true` to evenly space one to three ordinary bottom actions, centering a single action. Set it to `false` to keep those actions in fixed slots.
 
 Applying a theme preserves the saved value of each omitted field. Previews use the Android defaults for omitted fields, with `medium` width, timeline syncing off, and sparse spacing on. If any of these fields is present, including an explicit `false`, set the manifest's `compatibility.minVersionCode` to at least 101.

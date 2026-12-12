@@ -219,6 +219,19 @@
             "actionButtonsSpacedEvenly": {
               "type": "boolean"
             },
+            "videoSubtitleSize": {
+              "type": "integer",
+              "enum": [12, 14, 16, 18, 20, 24, 28, 32]
+            },
+            "autoHideVideoButtons": {
+              "type": "boolean"
+            },
+            "autoHideLyricsButtons": {
+              "type": "boolean"
+            },
+            "videoSubtitleBackground": {
+              "type": "boolean"
+            },
             "sparseBottomActionsSpacedEvenly": {
               "type": "boolean"
             },
